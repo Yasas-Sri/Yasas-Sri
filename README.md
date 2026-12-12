@@ -9,7 +9,7 @@
 ## Open source
 
 <!-- START_SECTION:summary -->
-32 merged PRs in 20 projects, 13 more open.
+32 merged PRs in 20 projects, 14 more open.
 <!-- END_SECTION:summary -->
 
 <img src="contributions.svg" alt="Projects I've had PRs merged into, drawn as a git graph" />
@@ -20,8 +20,8 @@
 | [pola-rs/polars](https://github.com/pola-rs/polars) | 40.8k | [1](https://github.com/pola-rs/polars/commits/main?author=Yasas-Sri) | 1 | [#30648](https://github.com/pola-rs/polars/pull/30648) |
 | [storytold/wordcraft](https://github.com/storytold/wordcraft) | 19.2k | [3](https://github.com/storytold/wordcraft/commits/main?author=Yasas-Sri) | 3 | [#823](https://github.com/storytold/wordcraft/pull/823), [#1604](https://github.com/storytold/wordcraft/pull/1604), [#4701](https://github.com/storytold/wordcraft/pull/4701) |
 | [meshery/meshery](https://github.com/meshery/meshery) | 12.5k | [2](https://github.com/meshery/meshery/commits/master?author=Yasas-Sri) | 1 | [#23644](https://github.com/meshery/meshery/pull/23644) |
-| [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 8.4k | [5](https://github.com/Oldcircle/geo-sleuth/commits/main?author=Yasas-Sri) | 5 | [View all](https://github.com/Oldcircle/geo-sleuth/pulls?q=is%3Apr+is%3Amerged+author%3AYasas-Sri) |
-| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 6.2k | [1](https://github.com/HKUDS/Game-Anything/commits/main?author=Yasas-Sri) | 1 | [#2](https://github.com/HKUDS/Game-Anything/pull/2) |
+| [Oldcircle/geo-sleuth](https://github.com/Oldcircle/geo-sleuth) | 8.5k | [5](https://github.com/Oldcircle/geo-sleuth/commits/main?author=Yasas-Sri) | 5 | [View all](https://github.com/Oldcircle/geo-sleuth/pulls?q=is%3Apr+is%3Amerged+author%3AYasas-Sri) |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 6.4k | [1](https://github.com/HKUDS/Game-Anything/commits/main?author=Yasas-Sri) | 1 | [#2](https://github.com/HKUDS/Game-Anything/pull/2) |
 | [apache/iggy](https://github.com/apache/iggy) | 5.4k | [1](https://github.com/apache/iggy/commits/master?author=Yasas-Sri) | 1 | [#4851](https://github.com/apache/iggy/pull/4851) |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | 5.3k | [1](https://github.com/microsoft/PyRIT/commits/main?author=Yasas-Sri) | 1 | [#4540](https://github.com/microsoft/PyRIT/pull/4540) |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) | 5.2k | [2](https://github.com/vllm-project/aibrix/commits/main?author=Yasas-Sri) | 2 | [#3582](https://github.com/vllm-project/aibrix/pull/3582), [#3670](https://github.com/vllm-project/aibrix/pull/3670) |
@@ -32,7 +32,7 @@
 | [pulseaiclub/phi](https://github.com/pulseaiclub/phi) | 1k | [1](https://github.com/pulseaiclub/phi/commits/main?author=Yasas-Sri) | 1 | [#536](https://github.com/pulseaiclub/phi/pull/536) |
 | [apache/camel-k](https://github.com/apache/camel-k) | 940 | [1](https://github.com/apache/camel-k/commits/main?author=Yasas-Sri) | 1 | [#6970](https://github.com/apache/camel-k/pull/6970) |
 | [NandhaKishorM/vegaml](https://github.com/NandhaKishorM/vegaml) | 327 | [1](https://github.com/NandhaKishorM/vegaml/commits/main?author=Yasas-Sri) | 1 | [#15](https://github.com/NandhaKishorM/vegaml/pull/15) |
-| [vx-lang/Vx](https://github.com/vx-lang/Vx) | 317 | [1](https://github.com/vx-lang/Vx/commits/main?author=Yasas-Sri) | 1 | [#3015](https://github.com/vx-lang/Vx/pull/3015) |
+| [vx-lang/Vx](https://github.com/vx-lang/Vx) | 318 | [1](https://github.com/vx-lang/Vx/commits/main?author=Yasas-Sri) | 1 | [#3015](https://github.com/vx-lang/Vx/pull/3015) |
 | [facebookresearch/swe-sweep](https://github.com/facebookresearch/swe-sweep) | 272 | [1](https://github.com/facebookresearch/swe-sweep/commits/main?author=Yasas-Sri) | 1 | [#7](https://github.com/facebookresearch/swe-sweep/pull/7) |
 | [TechTideOhio/binnacle](https://github.com/TechTideOhio/binnacle) | 87 | [7](https://github.com/TechTideOhio/binnacle/commits/main?author=Yasas-Sri) | 1 | [#7](https://github.com/TechTideOhio/binnacle/pull/7) |
 | [Station-House/marin-neuron-hunt](https://github.com/Station-House/marin-neuron-hunt) | 7 | [6](https://github.com/Station-House/marin-neuron-hunt/commits/main?author=Yasas-Sri) | 5 | [View all](https://github.com/Station-House/marin-neuron-hunt/pulls?q=is%3Apr+is%3Amerged+author%3AYasas-Sri) |
